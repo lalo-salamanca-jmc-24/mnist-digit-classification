@@ -1,0 +1,3 @@
+Using the MNIST dataset implement a digit classification pipeline using any ML framework (pyTorch / Tensorflow / Sci-kit learn etc)
+Deliverable(s):
+Implement a pipeline that takes as input an image of a digit (in whatever format you deem fit) and outputs the numerical digit as text.
